@@ -1,0 +1,16 @@
+{
+  "name": "bajaj-bfhl",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:frontend\"",
+    "dev:api": "node server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
