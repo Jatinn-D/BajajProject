@@ -4,10 +4,5 @@
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/$1" },
     { "source": "/(.*)", "destination": "/index.html" }
-  ],
-  "env": {
-    "USER_ID": "@user_id",
-    "EMAIL_ID": "@email_id",
-    "COLLEGE_ROLL_NUMBER": "@college_roll_number"
-  }
+  ]
 }
